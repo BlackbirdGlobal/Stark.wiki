@@ -2,7 +2,7 @@
 
 Stark is a computer science algorithms library. It is designed to build new algorithms on top of exisiting computer science algorithms.
 
-+ *Blackbird.Stark.Math.BigRational* - BigInteger with floating point value for really huge calculations. Precision might be adjusted, default value is 512 symbols after delimiter. Might be helpful for calculators development, etc.
++ *[Blackbird.Stark.Math.BigRational](https://github.com/Blackbird-tech/Stark/wiki/BigRational)* - BigInteger with floating point value for really huge calculations. Precision might be adjusted, default value is 512 symbols after delimiter. Might be helpful for calculators development, etc.
 
 + *Blackbird.Stark.Ranges.Range* - class that helps you work with ranges, you can find out whether they are overlapping and you can merge Ranges to one. Also there is extension methods for *IEnumberable<Range>* that merges all ranges that overlap. Might be helpful during sports programming.
  
