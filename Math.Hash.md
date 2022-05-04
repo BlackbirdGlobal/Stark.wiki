@@ -13,4 +13,13 @@ If object is an array then sum of hashes of elements is used.
 If object is a class then sum of hashes of it's members used.
 The formula is - `h(obj) = seed + offset * h(x1) + offset * h(x2) + ... + offset * h(xn) mod int.MaxValue`
 where `x1 ... xn` is members of obj
-The function is recursive, use of non-default seed and offset value is recommended.
+The function is recursive, so avoid to use it with circular references.
+Use of non-default seed and offset value is recommended to randomize output.
+
+
+# Sample usage
+
+    public override int GetHashcode()   
+    {  
+        return Hash.CalculateForObject(this, 5, 3);  
+    } 
