@@ -17,7 +17,7 @@ The function is recursive, so avoid to use it with circular references.
 Use of non-default seed and offset value is recommended to randomize output.
 
 
-# Sample usage
+### Sample usage
 
     public override int GetHashcode()   
     {  
