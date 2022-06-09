@@ -1,7 +1,7 @@
 Big floating point number type.
 
 
-## Usage
+## Sample Usage
 
 `var a = new BigRational(123.456);`
 
