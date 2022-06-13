@@ -10,6 +10,6 @@ Stark is a computer science algorithms library. It is designed to build new algo
 
 + *Blackbird.Stark.Trees* - there is two implementation of tree - AVL Tree and BinarySearch Tree. Might be used for performance critical apps as data containers. More trees will be added later.
 
-+ *[Blackbird.Stark.Math.Hash](https://github.com/Blackbird-tech/Stark/wiki/Math.Hash)* - there is some mathematic functions for calculating hash for custom GetHashCode implementation
++ *[Blackbird.Stark.Math.Hash](https://github.com/Blackbird-tech/Stark/wiki/Hash)* - there is some mathematic functions for calculating hash for custom GetHashCode implementation
 
 + *Blackbird.Stark.Collections* - there is my LinkedList implementation, since .NET has only ArrayLists. There is also TreeDictionary that is wrapper around trees mentioned above. You can use tree as conatiner for a dictionary.
