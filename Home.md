@@ -8,7 +8,7 @@ Stark is a computer science algorithms library. It is designed to build new algo
  
 + *Blackbird.Stark.Graph* - some APIs that can build graphs from char matrixes and search in graph using BFS. I used it for sports programming contests.
 
-+ *Blackbird.Stark.Trees* - there is two implementation of tree - AVL Tree and BinarySearch Tree. Might be used for performance critical apps as data containers. More trees will be added later.
++ *Blackbird.Stark.Trees* - there is three implementation of tree - AVL Tree, Red-Black Tree and BinarySearch Tree. Might be used for performance critical apps as data containers. More trees will be added later.
 
 + *[Blackbird.Stark.Math.Hash](https://github.com/Blackbird-tech/Stark/wiki/Hash)* - there is some mathematic functions for calculating hash for custom GetHashCode implementation
 
